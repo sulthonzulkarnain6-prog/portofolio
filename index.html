@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sulthon Zulkarnain Siregar — Portofolio Data Analyst &amp; Data Operations</title>
+    <meta
+      name="description"
+      content="Portofolio profesional Sulthon Zulkarnain Siregar — CRM & Data Processing Administrator (Data Analyst & Data Operations). Lulusan S1 Pendidikan Matematika UIN SU (IPK 3,79), berpengalaman mengelola >120.000 data CRM dengan Excel, Google Sheets, Python (Google Colab), dan SQL."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Chart.js & Plotly CDN untuk visualisasi interaktif -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"
+      defer
+    ></script>
+    <script
+      charset="utf-8"
+      src="https://cdn.plot.ly/plotly-2.35.2.min.js"
+      defer
+    ></script>
+    <script src="assets/bukti/treemap-data.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Navigasi Utama -->
+    <header class="navbar" id="top">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="Beranda Sulthon Zulkarnain Siregar">
+          <img
+            src="assets/foto-sulthon.jpg"
+            alt="Foto Sulthon Zulkarnain Siregar"
+            class="brand-avatar"
+          />
+          <span class="brand-text">
+            <strong>Sulthon Z. Siregar</strong>
+            <small>Data Analyst &amp; Data Ops</small>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navMenu"
+          aria-label="Buka menu navigasi"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu" id="navMenu" aria-label="Navigasi Halaman">
+          <a href="#ringkasan" class="nav-link">Keahlian</a>
+          <a href="#pengalaman" class="nav-link">Pengalaman</a>
+          <a href="#proyek" class="nav-link">Studi Kasus</a>
+          <a href="#bukti-kerja" class="nav-link">Bukti Colab &amp; Data</a>
+          <a href="#visualisasi" class="nav-link">Demo Grafik</a>
+          <a href="#kontak" class="nav-link nav-cta">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. HERO SECTION -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg-grid" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-identity-row">
+              <img
+                src="assets/foto-sulthon.jpg"
+                alt="Potret Sulthon Zulkarnain Siregar"
+                class="hero-photo"
+              />
+              <div>
+                <span class="hero-pill">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  Data Analyst &amp; Data Operations
+                </span>
+                <p class="hero-location">
+                  Medan, Sumatera Utara • CRM &amp; Data Processing Administrator
+                </p>
+              </div>
+            </div>
+
+            <h1 id="hero-title" class="hero-name">Sulthon Zulkarnain Siregar</h1>
+            <p class="hero-tagline">
+              Mengubah Data Mentah Menjadi Keputusan Bisnis yang Akurat
+            </p>
+            <p class="hero-subtext">
+              Lulusan <strong>S1 Pendidikan Matematika UIN Sumatera Utara (IPK 3,79/4,00)</strong>
+              yang berpengalaman mengelola, membersihkan, memvalidasi, dan menyusun laporan dari
+              <strong>&gt;120.000 data CRM dokter</strong> menggunakan Microsoft Excel, Google
+              Sheets, Python (Google Colab), dan SQL.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#proyek" class="btn btn-primary">
+                <span>Lihat Studi Kasus Proyek</span>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path
+                    fill-rule="evenodd"
+                    d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </a>
+              <a href="#kontak" class="btn btn-outline-light">Hubungi Saya</a>
+              <a
+                href="https://bit.ly/Portofolio-Sulthon"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light"
+              >
+                Folder Drive Portofolio ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Kartu Visual Ringkas Data Ops di Hero -->
+          <aside class="hero-visual" aria-label="Ringkasan Kualitas Data Nyata">
+            <div class="hero-card">
+              <div class="hero-card-header">
+                <span class="hero-card-title">Ringkasan Rekam Jejak Data</span>
+                <span class="status-badge-live">Terverifikasi</span>
+              </div>
+
+              <div class="hero-metric-main">
+                <div>
+                  <span class="metric-label">Basis Data CRM Dikelola</span>
+                  <strong class="metric-value">&gt;120.000+</strong>
+                </div>
+                <span class="metric-delta">LPK Kolegium THT-BKL</span>
+              </div>
+
+              <div class="hero-progress-list">
+                <div class="progress-item">
+                  <div class="progress-head">
+                    <span>Batch Colab Cleaning (2.828 → 1.812 Unik)</span>
+                    <strong>100% Valid</strong>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" style="width: 100%"></div>
+                  </div>
+                </div>
+
+                <div class="progress-item">
+                  <div class="progress-head">
+                    <span>Efisiensi Waktu Otomasi Python (vs Manual)</span>
+                    <strong>&gt;80%</strong>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill accent" style="width: 85%"></div>
+                  </div>
+                </div>
+
+                <div class="progress-item">
+                  <div class="progress-head">
+                    <span>Open Rate Broadcast Email (12.050 Terkirim)</span>
+                    <strong>30,10%</strong>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" style="width: 75%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-card-footer">
+                <span>Excel</span>
+                <span>Google Sheets</span>
+                <span>Python (Colab)</span>
+                <span>SQL (MySQL)</span>
+                <span>AI-Assisted</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2. RINGKASAN & KEAHLIAN (SKILLS) -->
+      <section class="section" id="ringkasan" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Profil &amp; Kompetensi</span>
+            <h2 id="skills-title" class="section-title">Ringkasan &amp; Keahlian Utama</h2>
+            <p class="section-desc">
+              Menggabungkan ketelitian kuantitatif <strong>S1 Pendidikan Matematika</strong> dengan
+              otomasi pengolahan data skala besar untuk menjaga integritas database dan kelancaran
+              komunikasi bisnis.
+            </p>
+          </div>
+
+          <div class="skills-layout">
+            <div class="about-card">
+              <h3>Ringkasan Profesional &amp; Pendidikan</h3>
+              <p>
+                Berpengalaman sebagai <strong>Admin CRM di LPK Kolegium THT-BKL</strong> yang
+                mengelola lebih dari 120.000 data dokter umum &amp; spesialis, serta sebagai
+                <strong>Fasilitator Pendamping UMKM di PT Bank BTPN Syariah Tbk</strong> untuk
+                <em>Customer Assessment</em>, Analisis SWOT, dan monitoring perkembangan usaha.
+              </p>
+              <p>
+                Terbiasa menulis skrip Python (pandas) di Google Colab, menyusun formula dinamis di
+                Excel &amp; Google Sheets, mengeksekusi query SQL, serta memanfaatkan AI untuk
+                mempercepat pengolahan data dengan tetap memverifikasi logika dan keakuratannya.
+              </p>
+
+              <div class="edu-box">
+                <div class="edu-head">
+                  <strong>S1 Pendidikan Matematika (S.Pd.)</strong>
+                  <span class="edu-gpa">IPK 3,79 / 4,00</span>
+                </div>
+                <p class="edu-school">
+                  Universitas Islam Negeri Sumatera Utara (UIN SU) • 2021 – 2025
+                </p>
+                <div class="org-tags">
+                  <span>Head of Community Service Division — PEMA</span>
+                  <span>Class Representative — KOSMA</span>
+                  <span>Member — HMJ Matematika</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="skills-panel">
+              <h3>Perangkat &amp; Keahlian Teknis</h3>
+              <div class="skills-badges" role="list">
+                <div class="skill-badge" role="listitem">
+                  <span class="skill-icon" aria-hidden="true">📊</span>
+                  <div>
+                    <strong>Microsoft Excel</strong>
+                    <small>VLOOKUP/XLOOKUP, IF, COUNTIF, Pivot Table &amp; Charts</small>
+                  </div>
+                </div>
+
+                <div class="skill-badge" role="listitem">
+                  <span class="skill-icon" aria-hidden="true">📑</span>
+                  <div>
+                    <strong>Google Sheets</strong>
+                    <small>Filter, Remove Duplicates, SUMIF, Data Validation, Dashboard</small>
+                  </div>
+                </div>
+
+                <div class="skill-badge" role="listitem">
+                  <span class="skill-icon" aria-hidden="true">🐍</span>
+                  <div>
+                    <strong>Python (Google Colab)</strong>
+                    <small>Pandas, OpenPyXL, Batch CSV/Excel Processing</small>
+                  </div>
+                </div>
+
+                <div class="skill-badge" role="listitem">
+                  <span class="skill-icon" aria-hidden="true">🧹</span>
+                  <div>
+                    <strong>Data Cleaning</strong>
+                    <small>Normalisasi Teks, Stripping Spasi &amp; Missing Value</small>
+                  </div>
+                </div>
+
+                <div class="skill-badge" role="listitem">
+                  <span class="skill-icon" aria-hidden="true">🗂️</span>
+                  <div>
+                    <strong>Deduplikasi</strong>
+                    <small>Deduplikasi Berbasis NIK, Email, Nama &amp; No. HP</small>
+                  </div>
+                </div>
+
+                <div class="skill-badge" role="listitem">
+                  <span class="skill-icon" aria-hidden="true">✅</span>
+                  <div>
+                    <strong>Validasi Data</strong>
+                    <small>Verifikasi 16 Digit NIK, Format WA &amp; Quality Assurance</small>
+                  </div>
+                </div>
+
+                <div class="skill-badge" role="listitem">
+                  <span class="skill-icon" aria-hidden="true">🎯</span>
+                  <div>
+                    <strong>Segmentasi</strong>
+                    <small>Segmentasi Profesi, Wilayah &amp; Target Broadcast</small>
+                  </div>
+                </div>
+
+                <div class="skill-badge" role="listitem">
+                  <span class="skill-icon" aria-hidden="true">🗄️</span>
+                  <div>
+                    <strong>SQL (MySQL / phpMyAdmin)</strong>
+                    <small>SELECT, WHERE, GROUP BY, JOIN, CASE WHEN</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. HIGHLIGHT DAMPAK (KPI CARDS) & PENGALAMAN KERJA -->
+      <section class="section section-tinted" id="dampak" aria-labelledby="kpi-title">
+        <div class="container">
+          <div class="section-header center">
+            <span class="section-eyebrow">Rekam Jejak Terukur</span>
+            <h2 id="kpi-title" class="section-title">Highlight Dampak &amp; Pengalaman Kerja</h2>
+            <p class="section-desc">
+              Pencapaian nyata dalam pengelolaan data CRM, otomasi pipeline, serta analisis
+              operasional lapangan.
+            </p>
+          </div>
+
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div class="kpi-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <p class="kpi-number">&gt;120.000+</p>
+              <h3 class="kpi-label">Data Dikelola</h3>
+              <p class="kpi-detail">
+                Mengelola, membersihkan, memvalidasi, dan memperbarui basis data dokter umum &amp;
+                spesialis di LPK Kolegium THT-BKL.
+              </p>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </div>
+              <p class="kpi-number">&lt; 30 Detik</p>
+              <h3 class="kpi-label">Proses Cleaning &amp; Validasi Otomatis</h3>
+              <p class="kpi-detail">
+                Pipeline Python di Google Colab memangkas pembersihan batch CSV dari 1,5–2 jam
+                manual menjadi hitungan detik (efisiensi &gt;80%).
+              </p>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <p class="kpi-number">IPK 3,79</p>
+              <h3 class="kpi-label">Latar Belakang S1 Pendidikan Matematika</h3>
+              <p class="kpi-detail">
+                Lulusan UIN Sumatera Utara dengan ketajaman logika kuantitatif, verifikasi numerik,
+                serta komunikasi analisis yang jelas.
+              </p>
+            </article>
+          </div>
+
+          <!-- Pengalaman Kerja -->
+          <div class="experience-section" id="pengalaman">
+            <h3 class="sub-section-title">Riwayat Pengalaman Kerja</h3>
+            <div class="exp-grid">
+              <article class="exp-card">
+                <div class="exp-header">
+                  <div>
+                    <span class="exp-period">Nov 2026 – Mei 2027</span>
+                    <h4>Fasilitator Pendamping UMKM (Internship)</h4>
+                    <p class="exp-company">PT Bank BTPN Syariah Tbk</p>
+                  </div>
+                  <span class="exp-tag">Analisis &amp; Lapangan</span>
+                </div>
+                <ul class="exp-list">
+                  <li>
+                    Melakukan pendampingan dan edukasi manajemen usaha serta literasi keuangan bagi
+                    nasabah prasejahtera produktif (ultra mikro).
+                  </li>
+                  <li>
+                    Melaksanakan <strong>Customer Assessment</strong> dan <strong>Analisis SWOT</strong>
+                    di lapangan untuk merumuskan strategi pemasaran &amp; digitalisasi usaha.
+                  </li>
+                  <li>
+                    Melakukan <em>Progress Monitoring</em> dan menyusun laporan evaluasi berkala
+                    melalui sistem internal perusahaan.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="exp-card exp-featured">
+                <div class="exp-header">
+                  <div>
+                    <span class="exp-period">Mei 2026 – Sekarang</span>
+                    <h4>Admin CRM</h4>
+                    <p class="exp-company">LPK Kolegium THT-BKL</p>
+                  </div>
+                  <span class="exp-tag active">Data &amp; CRM Ops</span>
+                </div>
+                <ul class="exp-list">
+                  <li>
+                    Mengelola dan memperbarui <strong>&gt;120.000 data</strong> dokter umum &amp;
+                    spesialis menggunakan Microsoft Excel dan Google Sheets.
+                  </li>
+                  <li>
+                    Melakukan <em>data cleaning</em>, filtering, sorting, validasi, dan deduplikasi
+                    berdasarkan nama, NIK, email, nomor telepon, profesi, dan wilayah.
+                  </li>
+                  <li>
+                    Menggunakan <strong>Python (Google Colab)</strong> + AI untuk otomasi pengolahan
+                    file Excel/CSV besar dengan verifikasi logika hasil secara ketat.
+                  </li>
+                  <li>
+                    Menyusun laporan CRM, segmentasi database, serta mengeksekusi broadcast &amp;
+                    follow-up melalui WhatsApp, email (4 akun), dan media sosial.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="exp-card">
+                <div class="exp-header">
+                  <div>
+                    <span class="exp-period">Okt 2024 – Des 2024</span>
+                    <h4>Internship Teacher (Matematika)</h4>
+                    <p class="exp-company">SMK Tritech Informatika Medan</p>
+                  </div>
+                  <span class="exp-tag">Pendidikan &amp; Excel</span>
+                </div>
+                <ul class="exp-list">
+                  <li>Mengajar mata pelajaran Matematika secara analitis dan terstruktur.</li>
+                  <li>
+                    Mengelola serta merekapitulasi data nilai siswa menggunakan Microsoft Excel.
+                  </li>
+                  <li>Menyusun administrasi pembelajaran dan dokumen evaluasi hasil belajar.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. STUDI KASUS PROYEK (PROJECTS) -->
+      <section class="section" id="proyek" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Portofolio Pilihan</span>
+            <h2 id="projects-title" class="section-title">Studi Kasus Proyek Nyata</h2>
+            <p class="section-desc">
+              Setiap studi kasus berikut disusun dari proyek riil dan dokumen portofolio yang telah
+              dikerjakan. Klik <strong>Lihat Detail</strong> untuk melihat masalah, langkah
+              pengerjaan, hasil, dan bukti tangkapan layarnya.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Proyek 1 -->
+            <article class="project-card">
+              <div class="project-top">
+                <span class="project-tag">Data Cleaning &amp; Deduplikasi</span>
+                <span class="project-metric-pill">&gt;120.000 Data • &lt;30 Detik</span>
+              </div>
+              <h3 class="project-title">Pembersihan &amp; Deduplikasi &gt;120.000 Data CRM</h3>
+              <p class="project-summary">
+                Menggabungkan file batch CSV peserta LMS &amp; basis data dokter LPK Kolegium
+                THT-BKL menggunakan Python (Google Colab). Pada batch sampel 2.828 baris, 1.016
+                duplikat NIK terdeteksi &amp; dibersihkan menjadi 1.812 data bersih tervalidasi.
+              </p>
+              <div class="project-tools">
+                <span>Python (Google Colab)</span>
+                <span>Pandas</span>
+                <span>OpenPyXL</span>
+                <span>Deduplikasi NIK</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-secondary btn-block open-project-modal"
+                data-project-id="crm-cleaning"
+              >
+                Lihat Detail &amp; Output Colab
+              </button>
+            </article>
+
+            <!-- Proyek 2 -->
+            <article class="project-card">
+              <div class="project-top">
+                <span class="project-tag">Segmentasi &amp; Broadcast CRM</span>
+                <span class="project-metric-pill">Open Rate 30,10%</span>
+              </div>
+              <h3 class="project-title">Segmentasi Data &amp; Monitoring Kampanye Broadcast</h3>
+              <p class="project-summary">
+                Membangun master database dokter tervalidasi serta dashboard Google Sheets
+                <em>Laporan Harian Broadcast Email (4 Akun)</em> dengan rekap mingguan otomatis:
+                12.050 terkirim, 3.627 open, dan rasio Open Rate 30,10%.
+              </p>
+              <div class="project-tools">
+                <span>Google Sheets</span>
+                <span>SUMIF / COUNTIF</span>
+                <span>Segmentasi Dokter</span>
+                <span>WA &amp; Email Blast</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-secondary btn-block open-project-modal"
+                data-project-id="broadcast-segmentation"
+              >
+                Lihat Detail &amp; Dashboard Sheets
+              </button>
+            </article>
+
+            <!-- Proyek 3 -->
+            <article class="project-card">
+              <div class="project-top">
+                <span class="project-tag">Excel Dashboard &amp; SQL Analysis</span>
+                <span class="project-metric-pill">1.000 Transaksi • $5,02M</span>
+              </div>
+              <h3 class="project-title">Otomatisasi Laporan Excel &amp; Analisis Retail SQL</h3>
+              <p class="project-summary">
+                Membersihkan 1.000 data transaksi retail dari sheet <code>BEFORE CLEANING</code> ke
+                <code>AFTER CLEANING</code>, membangun model Pivot Table ($5.019.265,23 omzet;
+                25.355 unit), serta mengeksekusi query SQL agregasi &amp; <code>INNER JOIN</code>.
+              </p>
+              <div class="project-tools">
+                <span>Microsoft Excel</span>
+                <span>Pivot &amp; Charts</span>
+                <span>MySQL / phpMyAdmin</span>
+                <span>JOIN &amp; CASE WHEN</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-secondary btn-block open-project-modal"
+                data-project-id="report-automation"
+              >
+                Lihat Detail, SQL &amp; Excel
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4B. SHOWCASE ARTEFAK ASLI (GOOGLE COLAB, SHEETS, SQL, EXCEL) -->
+      <section class="section section-tinted" id="bukti-kerja" aria-labelledby="proof-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Lampiran Portofolio Asli</span>
+            <h2 id="proof-title" class="section-title">
+              Hasil Pengolahan Google Colab, Google Sheets, SQL &amp; Excel
+            </h2>
+            <p class="section-desc">
+              Pilih tab di bawah untuk meninjau skrip Python asli di Google Colab, rekap dashboard
+              Google Sheets, query SQL di phpMyAdmin, hingga mengunduh file contoh Excel yang sudah
+              dibersihkan.
+            </p>
+          </div>
+
+          <div class="proof-container">
+            <div class="proof-tabs" role="tablist" aria-label="Pilih Artefak Bukti Kerja">
+              <button
+                type="button"
+                class="proof-tab active"
+                data-proof="colab"
+                role="tab"
+                aria-selected="true"
+              >
+                🐍 Colab Cleaning LMS
+              </button>
+              <button
+                type="button"
+                class="proof-tab"
+                data-proof="ipynb"
+                role="tab"
+                aria-selected="false"
+              >
+                📓 Notebook EDA (.ipynb)
+              </button>
+              <button
+                type="button"
+                class="proof-tab"
+                data-proof="sheets"
+                role="tab"
+                aria-selected="false"
+              >
+                📑 Google Sheets CRM
+              </button>
+              <button
+                type="button"
+                class="proof-tab"
+                data-proof="sql"
+                role="tab"
+                aria-selected="false"
+              >
+                🗄️ SQL (MySQL / phpMyAdmin)
+              </button>
+              <button
+                type="button"
+                class="proof-tab"
+                data-proof="excel"
+                role="tab"
+                aria-selected="false"
+              >
+                📊 Dataset &amp; Grafik Excel
+              </button>
+            </div>
+
+            <!-- Panel 1: Google Colab -->
+            <div class="proof-panel active" id="proof-colab" role="tabpanel">
+              <div class="proof-split">
+                <div class="proof-code-card">
+                  <div class="code-card-head">
+                    <span>CLEANING_DATA_LMS.ipynb — Google Colab</span>
+                    <span class="code-pill">Python + Pandas</span>
+                  </div>
+                  <pre class="code-block"><code>import os, re
+import pandas as pd
+from google.colab import files
+
+# 1. Gabungkan batch file CSV peserta
+csv_files = [f for f in uploaded_files if f.lower().endswith(".csv")]
+# 2. Deduplikasi berbasis NIK (simpan entri pertama)
+df_clean = df.drop_duplicates(subset=["NIK"], keep="first")
+# 3. Ekspor otomatis 1 file master Excel bersih
+OUTPUT_EXCEL = "Hasil_Rangkuman_Peserta_Lama_Tanpa_Duplikat_NIK.xlsx"</code></pre>
+
+                  <div class="terminal-output">
+                    <div class="terminal-label">Output Eksekusi Nyata (7 File CSV: 1.csv – 8.csv)</div>
+                    <pre><code>Total data awal gabungan : 2828
+Duplikat NIK dihapus     : 1016
+Data NIK kosong disimpan : 4
+Total data akhir bersih  : 1812
+
+VALIDASI:
+Seharusnya total akhir   : 1812
+Total akhir aktual       : 1812  [COCOK 100%]
+File hasil: Hasil_Rangkuman_Peserta_Lama_Tanpa_Duplikat_NIK.xlsx</code></pre>
+                  </div>
+                </div>
+
+                <div class="proof-gallery-col">
+                  <figure class="evidence-figure">
+                    <button
+                      type="button"
+                      class="evidence-zoom-btn"
+                      data-img="assets/bukti/colab-code.png"
+                      data-caption="Notebook Google Colab (CLEANING DATA LMS): Ingestion multi-file CSV dan ekspor Excel dengan Pandas & OpenPyXL."
+                    >
+                      <img
+                        src="assets/bukti/colab-code.png"
+                        alt="Tangkapan layar kode Python di Google Colab CLEANING DATA LMS"
+                      />
+                      <span class="zoom-hint">Klik untuk perbesar ↗</span>
+                    </button>
+                    <figcaption>
+                      <strong>Gb 1. Kode Pipeline Google Colab</strong> — Ingestion 7 file CSV
+                      peserta &amp; konfigurasi output Excel.
+                    </figcaption>
+                  </figure>
+
+                  <figure class="evidence-figure">
+                    <button
+                      type="button"
+                      class="evidence-zoom-btn"
+                      data-img="assets/bukti/colab-output.png"
+                      data-caption="Output Konsolidasi & Validasi Google Colab: 2.828 baris awal -> 1.016 duplikat NIK dihapus -> 1.812 baris bersih tervalidasi."
+                    >
+                      <img
+                        src="assets/bukti/colab-output.png"
+                        alt="Output terminal Google Colab menampilkan hasil deduplikasi 2828 menjadi 1812"
+                      />
+                      <span class="zoom-hint">Klik untuk perbesar ↗</span>
+                    </button>
+                    <figcaption>
+                      <strong>Gb 2. Output Log &amp; Validasi Otomatis</strong> — 1.016 duplikat NIK
+                      dihapus &amp; validasi akhir cocok 1.812 baris.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Google Sheets -->
+            <div class="proof-panel" id="proof-sheets" role="tabpanel" hidden>
+              <div class="sheets-summary-strip">
+                <div class="sheets-kpi">
+                  <span>Total Email Terkirim (Mingguan)</span>
+                  <strong>12.050</strong>
+                </div>
+                <div class="sheets-kpi">
+                  <span>Total Open</span>
+                  <strong>3.627</strong>
+                </div>
+                <div class="sheets-kpi">
+                  <span>Total Klik</span>
+                  <strong>84</strong>
+                </div>
+                <div class="sheets-kpi highlight">
+                  <span>Rata-Rata Open Rate</span>
+                  <strong>30,10%</strong>
+                </div>
+              </div>
+
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Akun Operasional</th>
+                      <th>Terkirim</th>
+                      <th>Open</th>
+                      <th>Klik</th>
+                      <th>Open Rate</th>
+                      <th>CTR</th>
+                      <th>CTOR</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Akun 1</td>
+                      <td>1.495</td>
+                      <td>426</td>
+                      <td>15</td>
+                      <td>28,49%</td>
+                      <td>1,00%</td>
+                      <td>3,52%</td>
+                    </tr>
+                    <tr>
+                      <td>Akun 2</td>
+                      <td>7.565</td>
+                      <td>2.342</td>
+                      <td>51</td>
+                      <td>30,96%</td>
+                      <td>0,67%</td>
+                      <td>2,18%</td>
+                    </tr>
+                    <tr>
+                      <td>Akun 3</td>
+                      <td>1.495</td>
+                      <td>414</td>
+                      <td>11</td>
+                      <td>27,69%</td>
+                      <td>0,74%</td>
+                      <td>2,66%</td>
+                    </tr>
+                    <tr>
+                      <td>Akun 4</td>
+                      <td>1.495</td>
+                      <td>445</td>
+                      <td>7</td>
+                      <td>29,77%</td>
+                      <td>0,47%</td>
+                      <td>1,57%</td>
+                    </tr>
+                  </tbody>
+                  <tfoot>
+                    <tr>
+                      <th>TOTAL MINGGUAN</th>
+                      <th>12.050</th>
+                      <th>3.627</th>
+                      <th>84</th>
+                      <th>30,10%</th>
+                      <th>0,70%</th>
+                      <th>2,32%</th>
+                    </tr>
+                  </tfoot>
+                </table>
+              </div>
+
+              <div class="proof-gallery-grid-3">
+                <figure class="evidence-figure">
+                  <button
+                    type="button"
+                    class="evidence-zoom-btn"
+                    data-img="assets/bukti/gsheets-harian.png"
+                    data-caption="Google Sheets: Laporan Harian Broadcast Email — 4 Akun (23/06/2026 – 27/07/2026) dengan perhitungan Open Rate, CTR, dan CTOR harian."
+                  >
+                    <img
+                      src="assets/bukti/gsheets-harian.png"
+                      alt="Laporan Harian Broadcast Email 4 Akun di Google Sheets"
+                    />
+                    <span class="zoom-hint">Perbesar ↗</span>
+                  </button>
+                  <figcaption><strong>Laporan Harian 4 Akun</strong> — Matriks harian otomatis.</figcaption>
+                </figure>
+
+                <figure class="evidence-figure">
+                  <button
+                    type="button"
+                    class="evidence-zoom-btn"
+                    data-img="assets/bukti/gsheets-rekap.png"
+                    data-caption="Google Sheets: Rekap Mingguan Otomatis (Total Terkirim 12.050, Open 3.627, Klik 84, Open Rate 30,10%) + Grafik Performa per Akun."
+                  >
+                    <img
+                      src="assets/bukti/gsheets-rekap.png"
+                      alt="Rekap Mingguan Otomatis dan grafik performa per akun di Google Sheets"
+                    />
+                    <span class="zoom-hint">Perbesar ↗</span>
+                  </button>
+                  <figcaption><strong>Rekap Mingguan Otomatis</strong> — Total 12.050 terkirim.</figcaption>
+                </figure>
+
+                <figure class="evidence-figure">
+                  <button
+                    type="button"
+                    class="evidence-zoom-btn"
+                    data-img="assets/bukti/gsheets-tren.png"
+                    data-caption="Google Sheets: Grafik Tren Harian pada Minggu Terpilih (21/07/2026 – 26/07/2026) lengkap dengan definisi metrik Open Rate, CTR, CTOR."
+                  >
+                    <img
+                      src="assets/bukti/gsheets-tren.png"
+                      alt="Grafik Tren Harian pada Minggu Terpilih di Google Sheets"
+                    />
+                    <span class="zoom-hint">Perbesar ↗</span>
+                  </button>
+                  <figcaption><strong>Tren Harian Minggu Terpilih</strong> — Visualisasi interaktif.</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- Panel 3: SQL -->
+            <div class="proof-panel" id="proof-sql" role="tabpanel" hidden>
+              <div class="proof-split">
+                <div class="proof-code-card">
+                  <div class="code-card-head">
+                    <span>portfolio_sql_sulthon.sales_data — MySQL</span>
+                    <span class="code-pill">1.000+ Transaksi</span>
+                  </div>
+                  <pre class="code-block"><code>-- Agregasi Omzet &amp; Performa Regional (Query 7)
+SELECT region,
+       COUNT(*) AS jumlah_transaksi,
+       SUM(quantity_sold) AS total_barang_terjual,
+       SUM(sales_amount) AS total_pendapatan,
+       AVG(sales_amount) AS rata_rata_transaksi
+FROM sales_data
+GROUP BY region
+ORDER BY total_pendapatan DESC;
+
+-- Evaluasi Pencapaian Target Sales Rep (Query 8)
+SELECT s.sales_rep,
+       SUM(s.sales_amount) AS total_penjualan,
+       t.target_penjualan,
+       ROUND((SUM(s.sales_amount) / t.target_penjualan) * 100, 2) AS persentase_capaian
+FROM sales_data s
+JOIN target_sales_rep t ON s.sales_rep = t.sales_rep
+GROUP BY s.sales_rep, t.target_penjualan
+ORDER BY total_penjualan DESC;</code></pre>
+
+                  <div class="sql-insights">
+                    <strong>Temuan Utama Query SQL:</strong>
+                    <ul>
+                      <li><strong>Wilayah North:</strong> Omzet tertinggi ($1.369.612,51 dari 267 transaksi).</li>
+                      <li><strong>Wilayah South:</strong> Rata-rata nilai keranjang tertinggi ($5.107,30).</li>
+                      <li><strong>Evaluasi Target (INNER JOIN):</strong> David &amp; Eve melampaui target &gt;115%.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="proof-gallery-col">
+                  <figure class="evidence-figure">
+                    <button
+                      type="button"
+                      class="evidence-zoom-btn"
+                      data-img="assets/bukti/sql-region.png"
+                      data-caption="Eksekusi SQL di phpMyAdmin: Agregasi GROUP BY region pada tabel sales_data (1.000 baris transaksi)."
+                    >
+                      <img
+                        src="assets/bukti/sql-region.png"
+                        alt="Hasil query SQL GROUP BY region di phpMyAdmin"
+                      />
+                      <span class="zoom-hint">Klik untuk perbesar ↗</span>
+                    </button>
+                    <figcaption>
+                      <strong>Output phpMyAdmin (GROUP BY region)</strong> — North memimpin dengan
+                      $1.369.612,51.
+                    </figcaption>
+                  </figure>
+
+                  <figure class="evidence-figure">
+                    <button
+                      type="button"
+                      class="evidence-zoom-btn"
+                      data-img="assets/bukti/sql-filter.png"
+                      data-caption="Eksekusi SQL di phpMyAdmin: Multi-criteria filtering (WHERE region = 'South' AND customer_type = 'Returning')."
+                    >
+                      <img
+                        src="assets/bukti/sql-filter.png"
+                        alt="Hasil query SQL multi-kriteria South Returning Customer di phpMyAdmin"
+                      />
+                      <span class="zoom-hint">Klik untuk perbesar ↗</span>
+                    </button>
+                    <figcaption>
+                      <strong>Multi-Criteria Filtering</strong> — Ekstraksi segmen pelanggan loyal
+                      wilayah South.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 4: Excel -->
+            <div class="proof-panel" id="proof-excel" role="tabpanel" hidden>
+              <div class="excel-header-bar">
+                <div>
+                  <h3>Sales_Data_Analysis_1000_Records_Cleaned.xlsx</h3>
+                  <p>
+                    Terdiri dari 4 sheet terstruktur: <code>BEFORE CLEANING</code> →
+                    <code>AFTER CLEANING</code> → <code>pivot data</code> → <code>dashboard</code>
+                    (Total Omzet $5.019.265,23 • Profit $6.487.847,07 • 25.355 Unit).
+                  </p>
+                </div>
+                <a
+                  href="assets/Sales_Data_Analysis_1000_Records_Cleaned.xlsx"
+                  download="Sales_Data_Analysis_1000_Records_Cleaned.xlsx"
+                  class="btn btn-primary"
+                >
+                  Unduh Contoh Excel (.xlsx) ↓
+                </a>
+              </div>
+
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Product_ID</th>
+                      <th>Sale_Date</th>
+                      <th>Sales_Rep</th>
+                      <th>Region</th>
+                      <th>Category</th>
+                      <th>Sales_Amount</th>
+                      <th>Qty</th>
+                      <th>Profit (Kalkulasi)</th>
+                      <th>Month / Year</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>1052</td>
+                      <td>2023-02-03</td>
+                      <td>Bob</td>
+                      <td>North</td>
+                      <td>Furniture</td>
+                      <td>$5.053,97</td>
+                      <td>18</td>
+                      <td>$2.060,46</td>
+                      <td>February 2023</td>
+                    </tr>
+                    <tr>
+                      <td>1093</td>
+                      <td>2023-04-21</td>
+                      <td>Bob</td>
+                      <td>West</td>
+                      <td>Furniture</td>
+                      <td>$4.384,02</td>
+                      <td>17</td>
+                      <td>$6.681,85</td>
+                      <td>April 2023</td>
+                    </tr>
+                    <tr>
+                      <td>1015</td>
+                      <td>2023-09-21</td>
+                      <td>David</td>
+                      <td>South</td>
+                      <td>Food</td>
+                      <td>$4.631,23</td>
+                      <td>30</td>
+                      <td>$3.295,20</td>
+                      <td>September 2023</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+                <div class="proof-gallery-grid-2">
+                <figure class="evidence-figure">
+                  <button
+                    type="button"
+                    class="evidence-zoom-btn"
+                    data-img="assets/bukti/excel-trend.png"
+                    data-caption="Visualisasi Excel Dashboard: Tren Fluktuasi Omzet & Profit Bulanan (2023) menunjukkan lonjakan Q4."
+                  >
+                    <img
+                      src="assets/bukti/excel-trend.png"
+                      alt="Grafik Tren Penjualan dan Profit Bulanan 2023"
+                    />
+                    <span class="zoom-hint">Klik untuk perbesar ↗</span>
+                  </button>
+                  <figcaption>
+                    <strong>Tren Penjualan &amp; Profit Bulanan</strong> — Mengidentifikasi lonjakan
+                    musiman kuartal IV.
+                  </figcaption>
+                </figure>
+
+                <figure class="evidence-figure">
+                  <button
+                    type="button"
+                    class="evidence-zoom-btn"
+                    data-img="assets/bukti/excel-category.png"
+                    data-caption="Visualisasi Excel Dashboard: Perbandingan Omzet & Laba Bersih per Kategori (Furniture, Clothing, Electronics, Food)."
+                  >
+                    <img
+                      src="assets/bukti/excel-category.png"
+                      alt="Grafik Perbandingan Sales dan Profit per Kategori"
+                    />
+                    <span class="zoom-hint">Klik untuk perbesar ↗</span>
+                  </button>
+                  <figcaption>
+                    <strong>Perbandingan Sales &amp; Profit per Kategori</strong> — Furniture
+                    ($1,78M) &amp; Clothing ($1,71M) penyumbang margin utama.
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- Panel 5: Notebook EDA (.ipynb) langsung dari Google Drive -->
+            <div class="proof-panel" id="proof-ipynb" role="tabpanel" hidden>
+              <div class="excel-header-bar">
+                <div>
+                  <h3>Pyton (pengolahan data).ipynb</h3>
+                  <p>
+                    Notebook Google Colab (9 sel aktif) untuk eksplorasi &amp; visualisasi dataset
+                    <code>country_wise_latest.csv</code> menggunakan Pandas, Seaborn, Matplotlib
+                    (Skala Log), IPyWidgets, dan Plotly Choropleth/Treemap.
+                  </p>
+                </div>
+                <div class="ipynb-actions">
+                  <a
+                    href="assets/Pyton%20(pengolahan%20data).ipynb"
+                    download="Pyton (pengolahan data).ipynb"
+                    class="btn btn-primary"
+                  >
+                    Unduh Notebook (.ipynb) ↓
+                  </a>
+                  <a
+                    href="https://drive.google.com/file/d/1zYxY4YMEsAOWHH5h-D8rjvhJODkA1_lV/view"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                  >
+                    Buka di Google Drive ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="proof-split">
+                <div class="proof-code-card">
+                  <div class="code-card-head">
+                    <span>Pyton (pengolahan data).ipynb — Sel Analisis &amp; Visualisasi</span>
+                    <span class="code-pill">Pandas • Seaborn • Plotly</span>
+                  </div>
+                  <pre class="code-block"><code># Sel 2: Upload &amp; baca CSV otomatis di Google Colab
+uploaded = files.upload()
+df = pd.read_csv(io.BytesIO(uploaded["country_wise_latest.csv"]))
+
+# Sel 3: Regresi Linear Confirmed vs Deaths (Seaborn)
+sns.regplot(data=df, x="Confirmed", y="Deaths",
+            scatter_kws={"alpha": 0.7}, line_kws={"color": "red"})
+
+# Sel 4: Top 10 Negara Kematian Tertinggi + Background Gradient
+top_deaths = df[["Country/Region", "Confirmed", "Deaths"]] \
+    .sort_values(by="Deaths", ascending=False).head(10)
+
+# Sel 6: Barplot Interaktif per WHO Region (Skala Logaritmik)
+ax.set_xscale("log")
+widgets.interact(plot_region_log, region=dropdown)
+
+# Sel 7 &amp; 8: Peta Sebaran Global &amp; Treemap Hirarki (Plotly)
+px.choropleth(df, locations="Country/Region", locationmode="country names", color="Confirmed")
+px.treemap(df, path=["WHO Region", "Country/Region"], values="Confirmed")</code></pre>
+
+                  <div class="sql-insights">
+                    <strong>Alur Pengolahan dalam Notebook:</strong>
+                    <ul>
+                      <li><strong>Ingesti Otomatis:</strong> Upload interaktif CSV/Excel (<code>country_wise_latest.csv</code>, 14.784 bytes).</li>
+                      <li><strong>Regresi &amp; Korelasi:</strong> Memetakan hubungan kasus terkonfirmasi dan kematian dengan garis tren regresi.</li>
+                      <li><strong>Skala Logaritmik &amp; Widget:</strong> Filter dropdown per <em>WHO Region</em> untuk membandingkan distribusi antarnegara yang jangkauan datanya sangat lebar.</li>
+                      <li><strong>Geospasial &amp; Hirarki:</strong> Peta dunia interaktif (<em>Choropleth</em>) dan <em>Treemap</em> di Plotly.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="proof-gallery-col">
+                  <figure class="evidence-figure">
+                    <div class="country-chart-switch" role="tablist" aria-label="Pilih Grafik Negara Notebook">
+                      <button
+                        type="button"
+                        class="country-pill active"
+                        data-country-chart="treemap"
+                        role="tab"
+                        aria-selected="true"
+                      >
+                        Treemap Wilayah &amp; Negara (Sel 8)
+                      </button>
+                      <button
+                        type="button"
+                        class="country-pill"
+                        data-country-chart="log"
+                        role="tab"
+                        aria-selected="false"
+                      >
+                        Western Pacific Log (Sel 6)
+                      </button>
+                      <button
+                        type="button"
+                        class="country-pill"
+                        data-country-chart="sea"
+                        role="tab"
+                        aria-selected="false"
+                      >
+                        South-East Asia (Sel 5)
+                      </button>
+                    </div>
+
+                    <!-- Treemap Interaktif Plotly (Sel 8) -->
+                    <div id="treemapPanel" class="treemap-panel">
+                      <div id="treemapChart" class="treemap-canvas" aria-label="Treemap Distribusi Kasus COVID-19 Berdasarkan Wilayah dan Negara"></div>
+                      <button
+                        type="button"
+                        id="treemapExpandBtn"
+                        class="zoom-hint treemap-zoom-btn"
+                      >
+                        Perbesar Treemap ↗
+                      </button>
+                    </div>
+
+                    <!-- Grafik Batang Wilayah (Sel 5 & 6) -->
+                    <button
+                      type="button"
+                      class="evidence-zoom-btn"
+                      id="countryChartZoomBtn"
+                      data-img="assets/bukti/colab-negara-log.png"
+                      data-caption="Output Aktual Sel 6 (.ipynb): Kasus Terkonfirmasi per Negara di Western Pacific (Skala Logaritmik)."
+                      hidden
+                    >
+                      <img
+                        id="countryChartImg"
+                        src="assets/bukti/colab-negara-log.png"
+                        alt="Grafik Kasus Terkonfirmasi per Negara"
+                        class="contain-img"
+                      />
+                      <span class="zoom-hint">Klik untuk perbesar ↗</span>
+                    </button>
+
+                    <figcaption id="countryChartCaption">
+                      <strong>Output Aktual Sel 8 (.ipynb)</strong> — Treemap interaktif
+                      <em>Distribusi Kasus COVID-19 Berdasarkan Wilayah &amp; Negara</em> (klik area
+                      wilayah untuk zoom).
+                    </figcaption>
+                  </figure>
+
+                  <div class="table-responsive">
+                    <table class="data-table">
+                      <thead>
+                        <tr>
+                          <th>#</th>
+                          <th>Country/Region (Sel 4 Output)</th>
+                          <th>Confirmed</th>
+                          <th>Deaths</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>1</td>
+                          <td>US</td>
+                          <td>4.290.259</td>
+                          <td>148.011</td>
+                        </tr>
+                        <tr>
+                          <td>2</td>
+                          <td>Brazil</td>
+                          <td>2.442.375</td>
+                          <td>87.618</td>
+                        </tr>
+                        <tr>
+                          <td>3</td>
+                          <td>United Kingdom</td>
+                          <td>301.708</td>
+                          <td>45.844</td>
+                        </tr>
+                        <tr>
+                          <td>4</td>
+                          <td>Mexico</td>
+                          <td>395.489</td>
+                          <td>44.022</td>
+                        </tr>
+                        <tr>
+                          <td>5</td>
+                          <td>Italy</td>
+                          <td>246.286</td>
+                          <td>35.112</td>
+                        </tr>
+                        <tr>
+                          <td>6</td>
+                          <td>India</td>
+                          <td>1.480.073</td>
+                          <td>33.408</td>
+                        </tr>
+                        <tr>
+                          <td>7</td>
+                          <td>France</td>
+                          <td>220.352</td>
+                          <td>30.212</td>
+                        </tr>
+                        <tr>
+                          <td>8</td>
+                          <td>Spain</td>
+                          <td>272.421</td>
+                          <td>28.432</td>
+                        </tr>
+                        <tr>
+                          <td>9</td>
+                          <td>Peru</td>
+                          <td>389.717</td>
+                          <td>18.418</td>
+                        </tr>
+                        <tr>
+                          <td>10</td>
+                          <td>Iran</td>
+                          <td>293.606</td>
+                          <td>15.912</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. DEMO VISUALISASI INTERAKTIF -->
+      <section class="section" id="visualisasi" aria-labelledby="viz-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Visualisasi Data Interaktif</span>
+            <h2 id="viz-title" class="section-title">
+              Demo Perbandingan Kualitas Data Sebelum vs Sesudah Cleaning
+            </h2>
+            <p class="section-desc">
+              Ubah dataset di bawah untuk membandingkan hasil proses cleaning &amp; validasi pada
+              <strong>Batch Nyata Google Colab (2.828 baris LMS)</strong>,
+              <strong>Master CRM Dokter (&gt;120.000 data)</strong>, dan
+              <strong>Monitoring Broadcast 4 Akun (12.050 email)</strong>.
+            </p>
+          </div>
+
+          <div class="viz-card">
+            <div class="viz-toolbar">
+              <div class="viz-control-group">
+                <span class="control-label">Pilih Dataset Proyek:</span>
+                <div class="pill-group" role="tablist" aria-label="Filter Dataset Visualisasi">
+                  <button
+                    type="button"
+                    class="filter-pill active"
+                    data-dataset="all"
+                    role="tab"
+                    aria-selected="true"
+                  >
+                    Master CRM Dokter (&gt;120.000 Data)
+                  </button>
+                  <button
+                    type="button"
+                    class="filter-pill"
+                    data-dataset="colab"
+                    role="tab"
+                    aria-selected="false"
+                  >
+                    Batch Colab LMS (2.828 Baris Nyata)
+                  </button>
+                  <button
+                    type="button"
+                    class="filter-pill"
+                    data-dataset="broadcast"
+                    role="tab"
+                    aria-selected="false"
+                  >
+                    Broadcast 4 Akun (12.050 Terkirim)
+                  </button>
+                </div>
+              </div>
+
+              <div class="viz-control-group">
+                <span class="control-label">Mode Tampilan Grafik:</span>
+                <div class="pill-group" role="tablist" aria-label="Mode Tampilan Grafik">
+                  <button
+                    type="button"
+                    class="mode-pill active"
+                    data-mode="percentage"
+                    role="tab"
+                    aria-selected="true"
+                  >
+                    Skor Kualitas / Rasio (%)
+                  </button>
+                  <button
+                    type="button"
+                    class="mode-pill"
+                    data-mode="errors"
+                    role="tab"
+                    aria-selected="false"
+                  >
+                    Volume Baris / Temuan
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kartu Ringkasan Delta -->
+            <div class="viz-stats-row">
+              <div class="viz-stat-box">
+                <span class="viz-stat-label" id="statLabel1">Integritas Data Keseluruhan</span>
+                <div class="viz-stat-values">
+                  <span class="before-val" id="statQualityBefore">62,4%</span>
+                  <span class="arrow-val" aria-hidden="true">→</span>
+                  <strong class="after-val" id="statQualityAfter">99,4%</strong>
+                </div>
+              </div>
+
+              <div class="viz-stat-box">
+                <span class="viz-stat-label" id="statLabel2">Duplikasi Dihapus</span>
+                <div class="viz-stat-values">
+                  <strong class="after-val" id="statDuplicatesRemoved">18.400+ baris</strong>
+                </div>
+              </div>
+
+              <div class="viz-stat-box">
+                <span class="viz-stat-label" id="statLabel3">Waktu Pemrosesan</span>
+                <div class="viz-stat-values">
+                  <strong class="after-val" id="statFormattedFixed">1,5–2 Jam → &lt;30 dtk</strong>
+                </div>
+              </div>
+
+              <div class="viz-stat-box">
+                <span class="viz-stat-label" id="statLabel4">Data Bersih Siap Pakai</span>
+                <div class="viz-stat-values">
+                  <strong class="after-val" id="statReadyRows">120.000+ kontak</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Canvas Chart.js -->
+            <div class="chart-wrapper">
+              <canvas
+                id="dataQualityChart"
+                aria-label="Grafik perbandingan kualitas data sebelum dan sesudah proses cleaning"
+                role="img"
+              ></canvas>
+              <div id="chartFallback" class="chart-fallback" hidden></div>
+            </div>
+
+            <p class="viz-footnote" id="vizFootnote">
+              *Menggabungkan metrik aktual dari log Google Colab (2.828 → 1.812 baris bersih),
+              Google Sheets (12.050 terkirim; Open Rate 30,10%), serta ringkasan evaluasi master CRM
+              &gt;120.000 data.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. KONTAK -->
+      <section class="section contact-section" id="kontak" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-info">
+              <span class="section-eyebrow light">Mari Terhubung</span>
+              <h2 id="contact-title" class="contact-title">
+                Siap Berkontribusi sebagai Data Analyst &amp; Data Operations
+              </h2>
+              <p class="contact-desc">
+                Berdomisili di <strong>Medan, Sumatera Utara</strong> dan terbuka untuk peluang
+                kerja penuh waktu maupun proyek pengolahan data. Silakan hubungi saya langsung
+                melalui LinkedIn, Email, WhatsApp, atau telusuri folder dokumen asli di Google
+                Drive.
+              </p>
+              <div class="contact-drive-wrap">
+                <a
+                  href="https://bit.ly/Portofolio-Sulthon"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  Buka Folder Portofolio Drive (bit.ly/Portofolio-Sulthon) ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                href="https://www.linkedin.com/in/sulthon-zulkarnain-siregar-5b32933ab"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-btn linkedin"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+                  />
+                </svg>
+                <span>
+                  <strong>LinkedIn</strong>
+                  <small>Sulthon Zulkarnain Siregar</small>
+                </span>
+              </a>
+
+              <a
+                href="mailto:zulkarnainsulthon3@gmail.com?subject=Peluang%20Data%20Analyst%20%26%20Data%20Operations"
+                class="contact-btn email"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>
+                  <strong>Email</strong>
+                  <small>zulkarnainsulthon3@gmail.com</small>
+                </span>
+              </a>
+
+              <a
+                href="https://wa.me/6285359128262?text=Halo%20Sulthon%2C%20saya%20telah%20melihat%20portofolio%20Data%20Analyst%20%26%20Data%20Operations%20Anda."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-btn whatsapp"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 14.08c-.24.68-1.42 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.37-5.15-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.27-.3.6-.38.8-.38.2 0 .4 0 .58.01.18.01.43-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.32.38-.45.51-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.17 1.41Z"
+                  />
+                </svg>
+                <span>
+                  <strong>WhatsApp</strong>
+                  <small>+62 853-5912-8262</small>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="currentYear">2026</span> Sulthon Zulkarnain Siregar — Medan, Sumatera
+          Utara.
+        </p>
+        <a href="#top" class="back-to-top">Kembali ke Atas ↑</a>
+      </div>
+    </footer>
+
+    <!-- Modal Detail Studi Kasus Proyek -->
+    <div
+      class="modal-backdrop"
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      hidden
+    >
+      <div class="modal-dialog" role="document">
+        <div class="modal-header">
+          <div>
+            <span class="modal-eyebrow" id="modalCategory">Studi Kasus</span>
+            <h3 class="modal-title" id="modalTitle">Judul Proyek</h3>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            id="modalClose"
+            aria-label="Tutup detail studi kasus"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-block">
+            <h4>
+              <span class="block-badge problem">1</span>
+              Masalah yang Dihadapi
+            </h4>
+            <p id="modalProblem"></p>
+          </div>
+
+          <div class="modal-block">
+            <h4>
+              <span class="block-badge process">2</span>
+              Langkah Pengerjaan
+            </h4>
+            <ul id="modalSteps" class="modal-steps"></ul>
+          </div>
+
+          <div class="modal-block modal-result-box">
+            <h4>
+              <span class="block-badge result">3</span>
+              Hasil &amp; Dampak Bisnis
+            </h4>
+            <ul id="modalResults" class="modal-steps"></ul>
+          </div>
+
+          <div class="modal-evidence-block" id="modalEvidence"></div>
+
+          <div class="modal-tools-row" id="modalTools"></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" id="modalDoneBtn">Tutup Detail</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox Perbesar Gambar Bukti Kerja -->
+    <div
+      class="modal-backdrop lightbox-backdrop"
+      id="imageLightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightboxCaption"
+      hidden
+    >
+      <div class="lightbox-dialog" role="document">
+        <button
+          type="button"
+          class="lightbox-close"
+          id="lightboxClose"
+          aria-label="Tutup pratinjau gambar"
+        >
+          &times;
+        </button>
+        <img id="lightboxImg" src="" alt="" />
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <!-- Modal Layar Lebar Treemap Interaktif -->
+    <div
+      class="modal-backdrop lightbox-backdrop"
+      id="treemapModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="treemapModalTitle"
+      hidden
+    >
+      <div class="lightbox-dialog treemap-modal-dialog" role="document">
+        <button
+          type="button"
+          class="lightbox-close"
+          id="treemapModalClose"
+          aria-label="Tutup pratinjau Treemap"
+        >
+          &times;
+        </button>
+        <h3 id="treemapModalTitle" class="treemap-modal-title">
+          Treemap Interaktif — Distribusi Kasus COVID-19 Berdasarkan Wilayah &amp; Negara
+        </h3>
+        <div id="treemapModalChart" class="treemap-modal-canvas"></div>
+      </div>
+    </div>
+  </body>
+</html>
